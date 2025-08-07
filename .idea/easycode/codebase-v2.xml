@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/src/main/kotlin/quiz/Chapter1Quiz.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/BlockBody.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/ForWithRanges.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/HelloWorld.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/IndexIntoString.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/InString.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/IterateOverString.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/IterationVsMembership.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/MultiplyByTwo.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/Types.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/Vals.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/src/main/kotlin/Vars.kt;/Users/taewon/workspace/study-repos/atomic-kotlin/build.gradle.kts;/Users/taewon/workspace/study-repos/atomic-kotlin/settings.gradle.kts" />
+  </component>
+</project>
